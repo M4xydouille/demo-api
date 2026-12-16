@@ -10,8 +10,8 @@ pipeline {
     }
 
     environment {
-        REGISTRY   = 'docker.io'
-        IMAGE_NAME = 'm4xydouille/demo-api'
+        REGISTRY   = 'localhost:5000'   // registre prive (Docker Hub pas encore dispo)
+        IMAGE_NAME = 'localhost:5000/demo-api'
     }
 
     stages {
