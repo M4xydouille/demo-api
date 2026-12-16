@@ -10,8 +10,8 @@ pipeline {
     }
 
     environment {
-        REGISTRY   = 'localhost:5000'   // registre prive (Docker Hub pas encore dispo)
-        IMAGE_NAME = 'localhost:5000/demo-api'
+        REGISTRY   = 'docker.io'
+        IMAGE_NAME = 'maxyprimess/demo-api'
     }
 
     stages {
